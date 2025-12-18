@@ -1,0 +1,21 @@
+{
+  "name": "cyber-terminal",
+  "displayName": "cyber-terminal",
+  "description": "modern dark theme with neon elements",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "cyber-terminal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cyber-terminal-color-theme.json"
+      }
+    ]
+  }
+}
